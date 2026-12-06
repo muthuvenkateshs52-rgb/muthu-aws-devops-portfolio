@@ -9,6 +9,6 @@ The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes the site
 Open `index.html` in a browser.
 
 ## Profile
-- 6.11 years total professional experience
+- 6.9 years total professional experience
 - 3.5 years AWS DevOps experience
 - Focus: AWS, EKS/Kubernetes, CI/CD, infrastructure automation, Linux and database operations
